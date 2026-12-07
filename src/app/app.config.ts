@@ -17,7 +17,8 @@ import {
   MoonOutline,
   GlobalOutline,
   InstagramOutline,
-  CloseOutline
+  CloseOutline,
+  CompassOutline
 } from '@ant-design/icons-angular/icons';
 
 registerLocaleData(pt);
@@ -41,7 +42,8 @@ export const appConfig: ApplicationConfig = {
       MoonOutline,
       GlobalOutline,
       InstagramOutline,
-      CloseOutline
+      CloseOutline,
+      CompassOutline
     ]),
     provideTranslateService({
       loader: provideTranslateHttpLoader({

@@ -3,6 +3,7 @@
     "logoAlt": "Logo AfirmaSUS Sertão em Flor",
     "mainNavAria": "Navegação principal",
     "navCourses": "Cursos",
+    "navServices": "Serviços de Apoio",
     "navAboutUs": "Sobre Nós",
     "mobileNavAria": "Abrir menu mobile",
     "themeToggle": "Alternar tema",
@@ -36,6 +37,30 @@
       "name": "Promoção da Saúde das Pessoas LGBTQIA+",
       "imgAlt": "Capa do curso Promoção da Saúde das Pessoas LGBTQIA+, com ilustração de um profissional de saúde atendendo um paciente em um consultório"
     }
+  },
+  "services": {
+    "heading": "Serviços para a população LGBTQIAPN+ no Vale do São Francisco",
+    "description": "",
+    "th1": "Serviço",
+    "th2": "Localização",
+    "r1c1": "SEDES",
+    "r1c2": "Praça da Bandeira (ao lado da Catedral)- Centro, Juazeiro - BA",
+    "r1c2Address": "https://maps.app.goo.gl/GJcRsap8Dzn7Yv1i8",
+    "r2c1": "Casa Cores",
+    "r2c2": "R. Barbosa Lima, 193 - Centro, Petrolina - PE",
+    "r2c2Address": "https://maps.app.goo.gl/mg3RcpmXtsYn2dRB9",
+    "r3c1": "Ambulatório Trans",
+    "r3c2": "IDOMED - Jua Garden Shopping",
+    "r3c2Address": "https://maps.app.goo.gl/KmciL1RubhNRPsnq8",
+    "r4c1": "Acolhimento Pajubá",
+    "r4c2": "SESME Municipal",
+    "r4c2Address": "https://maps.app.goo.gl/jRXct5Rea5iEsodEA",
+    "r5c1": "Defensoria Pública",
+    "r5c2": "Rua do Paraíso, 306",
+    "r5c2Address": "https://maps.app.goo.gl/bGy3dP3kzNTZYBdh7",
+    "r6c1": "Centro de Promoção e Defesa dos Direitos LGBTQIAPN+",
+    "r6c2": "Rua Chile, 282- Coreia, Juazeiro-BA",
+    "r6c2Address": "https://maps.app.goo.gl/xKwdGEVGVFPpG1Qd7"
   },
   "aboutus": {
     "description": "O <strong>AfirmaSUS - Sertão em Flor</strong> é um projeto da Universidade Federal do Vale do São Francisco, vinculado ao Ministério da Saúde. Realizamos ações de extensão, pesquisa, ensino e cultura voltadas à população LGBTQIAPN+ e aos povos de terreiro.",
