@@ -15,6 +15,9 @@
       <ul nz-menu [nzTheme]="themeService.isDark() ? 'dark' : 'light'" nzMode="horizontal" class="header-nav">
         <li nz-menu-item [nzSelected]="activeSection() === 'courses-section'">
           <a routerLink="/home" fragment="courses-section">{{ 'layout.navCourses' | translate }}</a>
+        </li>        
+        <li nz-menu-item [nzSelected]="activeSection() === 'services-section'">
+          <a routerLink="/home" fragment="services-section">{{ 'layout.navServices' | translate }}</a>
         </li>
         <li nz-menu-item [nzSelected]="activeSection() === 'aboutus-section'">
           <a routerLink="/home" fragment="aboutus-section">{{ 'layout.navAboutUs' | translate }}</a>
@@ -59,6 +62,9 @@
       <ul nz-menu [nzTheme]="themeService.isDark() ? 'dark' : 'light'" nzMode="vertical" (click)="closeMobileNav()" class="mobile-nav-menu">
         <li nz-menu-item [nzSelected]="activeSection() === 'courses-section'">
           <a routerLink="/home" fragment="courses-section">{{ 'layout.navCourses' | translate }}</a>
+        </li>
+        <li nz-menu-item [nzSelected]="activeSection() === 'services-section'">
+          <a routerLink="/home" fragment="services-section">{{ 'layout.navServices' | translate }}</a>
         </li>
         <li nz-menu-item [nzSelected]="activeSection() === 'aboutus-section'">
           <a routerLink="/home" fragment="aboutus-section">{{ 'layout.navAboutUs' | translate }}</a>

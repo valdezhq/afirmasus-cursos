@@ -37,6 +37,30 @@
       "imgAlt": "Portada del curso Promoción de la Salud de las Personas LGBTQIA+, con la ilustración de un profesional de la salud atendiendo a un paciente en un consultorio"
     }
   },
+  "services": {
+    "heading": "Servicios para la población LGBTQIAPN+ en el Vale do São Francisco",
+    "description": "",
+    "th1": "Servicio",
+    "th2": "Ubicación",
+    "r1c1": "SEDES",
+    "r1c2": "Praça da Bandeira (al lado de la Catedral) - Centro, Juazeiro - BA",
+    "r1c2Address": "https://maps.app.goo.gl/GJcRsap8Dzn7Yv1i8",
+    "r2c1": "Casa Cores",
+    "r2c2": "R. Barbosa Lima, 193 - Centro, Petrolina - PE",
+    "r2c2Address": "https://maps.app.goo.gl/mg3RcpmXtsYn2dRB9",
+    "r3c1": "Consultorio Trans",
+    "r3c2": "IDOMED - Jua Garden Shopping",
+    "r3c2Address": "https://maps.app.goo.gl/KmciL1RubhNRPsnq8",
+    "r4c1": "Acogida Pajubá",
+    "r4c2": "SESME Municipal",
+    "r4c2Address": "https://maps.app.goo.gl/jRXct5Rea5iEsodEA",
+    "r5c1": "Defensoría Pública",
+    "r5c2": "Rua do Paraíso, 306",
+    "r5c2Address": "https://maps.app.goo.gl/bGy3dP3kzNTZYBdh7",
+    "r6c1": "Centro de Promoción y Defensa de los Derechos LGBTQIAPN+",
+    "r6c2": "Rua Chile, 282 - Coreia, Juazeiro - BA",
+    "r6c2Address": "https://maps.app.goo.gl/xKwdGEVGVFPpG1Qd7"
+  },
   "aboutus": {
     "description": "<strong>AfirmaSUS - Sertão em Flor</strong> es un proyecto de la Universidad Federal del Valle del São Francisco, vinculado al Ministerio de Salud de Brasil. Realizamos acciones de extensión, investigación, enseñanza y cultura dirigidas a la población LGBTQIAPN+ y a los pueblos de terreiro.",
     "instagramTitle": "Sigue nuestro Instagram",
